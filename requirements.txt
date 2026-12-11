@@ -1,0 +1,8 @@
+numpy
+librosa
+soundfile
+Pillow
+requests
+torch
+demucs
+faster-whisper
